@@ -1,0 +1,19 @@
+# Frontend Capstone — Cursor Rules
+
+## Project
+This is a frontend capstone project. Prefer modern JavaScript/TypeScript and component-based UI patterns.
+
+## Code Style
+- Write clear, readable code with meaningful names
+- Keep components small and focused
+- Match existing patterns in the codebase
+
+## Conventions
+- Use functional components and hooks (React)
+- Prefer CSS modules or a consistent styling approach
+- Avoid committing secrets or `.env` files
+
+## AI Behavior
+- Make minimal, focused changes
+- Do not add unnecessary abstractions or comments
+- Ask before making large refactors
